@@ -414,7 +414,7 @@ document.addEventListener("DOMContentLoaded", () => {
       features.forEach((card, i) => {
         setTimeout(() => {
           card.classList.add("speed-show");
-          card.classList.remove("speed-hidden");
+          card.classList.remove("speed-hidden");     
         }, i * 140);
       });
 
@@ -448,7 +448,7 @@ document.addEventListener("DOMContentLoaded", () => {
 
       cards.forEach((card, index) => {
         setTimeout(() => {
-          card.classList.add("ott-show");
+          card.classList.add("ott-show"); 
           card.classList.remove("ott-hidden");
         }, index * 180);
       });
@@ -530,15 +530,11 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     { threshold: 0.35 }
   );
-
   observer.observe(reviewsSection);
 });
-
-// broadband plan page hero
 document.addEventListener("DOMContentLoaded", () => {
   const hero = document.querySelector(".reveal-plans-hero");
   if (!hero) return;
-
   const observer = new IntersectionObserver(
     ([entry]) => {
       if (entry.isIntersecting) {
@@ -548,13 +544,9 @@ document.addEventListener("DOMContentLoaded", () => {
     },
     { threshold: 0.4 }
   );
-
   observer.observe(hero);
 });
 
-// ======== About Page ==========
-
-// About Page Hero
 document.addEventListener("DOMContentLoaded", () => {
   const aboutHero = document.querySelector(".reveal-about-hero");
   if (!aboutHero) return;
@@ -572,7 +564,6 @@ document.addEventListener("DOMContentLoaded", () => {
   observer.observe(aboutHero);
 });
 
-// About Netfix section
 document.addEventListener("DOMContentLoaded", () => {
   document.querySelectorAll(".about-reveal-v2").forEach(section => {
     const observer = new IntersectionObserver(
@@ -590,7 +581,6 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
-// ======== Infographic Animation ============
 document.addEventListener("DOMContentLoaded", () => {
   const section = document.querySelector(".infographic-animate");
   if (!section) return;
@@ -623,9 +613,7 @@ document.addEventListener("DOMContentLoaded", () => {
 });
 
 
-// ========= Our Team Page =============
 
-// Hero section
 document.addEventListener("DOMContentLoaded", () => {
   const hero = document.querySelector(".team-hero-animate");
   if (!hero) return;
